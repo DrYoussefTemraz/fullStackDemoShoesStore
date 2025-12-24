@@ -1,0 +1,51 @@
+// Products data
+export const products = [
+    {
+        id: 1,
+        name: 'ISLAY',
+        description: 'Tan Scotch Grain',
+        price: '£650',
+        image: 'https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=800&q=80',
+        category: 'Boot',
+    },
+    {
+        id: 2,
+        name: 'AUDLEY',
+        description: 'Black Calf',
+        price: '£530',
+        image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80',
+        category: 'Oxford',
+    },
+    {
+        id: 3,
+        name: 'CAVENDISH',
+        description: 'Dark Brown Suede',
+        price: '£495',
+        image: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=800&q=80',
+        category: 'Loafer',
+    },
+    {
+        id: 4,
+        name: 'GALWAY',
+        description: 'Rough-Out Suede',
+        price: '£695',
+        image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=800&q=80',
+        category: 'Boot',
+    },
+    {
+        id: 5,
+        name: 'PEMBROKE',
+        description: 'Black Cordovan',
+        price: '£825',
+        image: 'https://images.unsplash.com/photo-1605812860427-4024433a70fd?auto=format&fit=crop&w=800&q=80',
+        category: 'Derby',
+    },
+    {
+        id: 6,
+        name: 'BOSTON',
+        description: 'Green Suede',
+        price: '£545',
+        image: 'https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=800&q=80',
+        category: 'Loafer',
+    },
+];
